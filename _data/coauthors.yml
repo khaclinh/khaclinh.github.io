@@ -1,0 +1,5 @@
+# Map co-author last names (lowercase) to their homepages so they are linked on the publications page, e.g.:
+# "coauthor":
+#   - firstname: ["A.", "Alice"]
+#     url: https://example.com
+{}

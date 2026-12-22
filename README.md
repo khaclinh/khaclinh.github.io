@@ -1,31 +1,37 @@
-# Personal Scientific Homepage (GitHub Pages)
+# Personal Scientific Homepage
 
-This repo is a minimal Jekyll site with:
-- **Recent updates** as the main page (`index.md`)
-- **About** (`about.md`)
-- **Publications** (`publications.md`) driven by `_data/publications.yml`
-- **Stories** under `/stories/` (plus a `_stories` collection)
+Source of [khaclinh.github.io](https://khaclinh.github.io), built with Jekyll and the
+[al-folio](https://github.com/alshedivat/al-folio) theme.
 
-## Quick start
-1. Put this repo on GitHub.
-2. In **Settings → Pages**, select:
-   - Source: **Deploy from a branch**
-   - Branch: **main** (or master), folder: **/** (root)
-3. Edit `_config.yml`:
-   - `title`, `tagline`, `description`
-   - `url` (your site URL)
-   - `baseurl` ("" for user site; "/repo" for project site)
-4. Commit and push.
+## Where things live
 
-## Adding content
-- Add a new update: create a Markdown file in `_updates/` with front matter:
-  ```yaml
-  ---
-  title: "My update"
-  date: 2026-01-01
-  ---
-  ```
-- Add a story: create a Markdown file in `_stories/`.
+| What | File / folder |
+|---|---|
+| Name, URL, site settings | `_config.yml` |
+| Home page (bio, photo, selected papers, news, latest posts) | `_pages/about.md`, photo in `assets/img/prof_pic.jpg` |
+| Social / contact links | `_data/socials.yml` |
+| Publications (BibTeX, `selected={true}` shows on home page) | `_bibliography/papers.bib`, venue badges in `_data/venues.yml` |
+| News / short updates | `_news/YYYY-MM-DD-title.md` |
+| Stories / blog posts | `_posts/YYYY-MM-DD-title.md` |
+| Images, videos, data, PDFs | `assets/img/`, `assets/video/`, `assets/pdf/` |
 
-## Notes
-- If you currently have a `.nojekyll` file in the repo, remove it (Jekyll must run).
+`_posts/2026-01-02-videos-and-charts.md` is a template showing how to embed videos, interactive
+charts (Plotly, including one drawn from `data.json`), and math. More examples (Plotly, ECharts, Jupyter notebooks,
+diagrams, galleries, ...) are in the [al-folio sample posts](https://github.com/alshedivat/al-folio/tree/main/_posts).
+
+## Deployment
+
+Every push to `main` runs the **Deploy site** GitHub Action (`.github/workflows/deploy.yml`), which
+builds the site and pushes it to the `gh-pages` branch. One-time setup on GitHub:
+
+1. **Settings → Actions → General → Workflow permissions**: select **Read and write permissions**.
+2. **Settings → Pages → Build and deployment**: Source **Deploy from a branch**, branch **gh-pages**, folder **/ (root)**.
+
+## Local preview
+
+```bash
+docker compose pull
+docker compose up
+```
+
+Then open <http://localhost:8080>. See `docs/INSTALL.md` for other options.
