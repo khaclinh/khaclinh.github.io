@@ -1,18 +1,15 @@
 # People shown on the /connections/ page.
 #   tier:      1 = closest, 2, 3, 4 = wider network (controls distance from the center, node size, and line width)
 #   highlight: true = bold name and outlined node
-#   group:     one of the keys in `groups` (controls node color)
+#   group:     current or former (controls node color)
 #   links:     extra lines between people (e.g. co-authors), drawn thin and light
 
 me:
   name: Linh Trinh
 
 groups:
-  uantwerp: University of Antwerp – imec
-  industry: Industry
-  monash: Monash University
-  academia: Other academia
-  other: Other
+  current: Current collaborators
+  former: Former collaborators
 
 people:
   - id: anwar
@@ -20,7 +17,7 @@ people:
     role: Senior Researcher, IDLab, University of Antwerp – imec
     relation: Main PhD supervisor
     url: https://aanwark.github.io/
-    group: uantwerp
+    group: current
     tier: 1
     highlight: true
 
@@ -29,7 +26,7 @@ people:
     role: Professor, IDLab, University of Antwerp – imec
     relation: PhD co-supervisor
     url: https://www.uantwerpen.be/nl/personeel/siegfried-mercelis/
-    group: uantwerp
+    group: current
     tier: 1
     highlight: true
 
@@ -38,7 +35,7 @@ people:
     role: Engineering Manager, Meta
     relation: Former colleague
     url: https://www.linkedin.com/in/hoangnguyen79/
-    group: industry
+    group: former
     tier: 2
     highlight: true
 
@@ -47,7 +44,7 @@ people:
     role: Principal Engineer, Microsoft GenAI
     relation: Former colleague
     url: https://nguyenbh.github.io/
-    group: industry
+    group: former
     tier: 2
     highlight: true
 
@@ -56,7 +53,7 @@ people:
     role: Director of AI Research, FPT
     relation: Former colleague
     url: https://www.linkedin.com/in/dung-nguyen-69b44430/
-    group: industry
+    group: former
     tier: 2
     highlight: true
 
@@ -65,7 +62,7 @@ people:
     role: Senior Engineering Director, NVIDIA
     relation: Former colleague
     url: https://www.linkedin.com/in/huy-q-nguyen-5a21a27/
-    group: industry
+    group: former
     tier: 3
     highlight: true
 
@@ -74,7 +71,7 @@ people:
     role: Professor, Faculty of Engineering, Monash University
     relation: Former supervisor
     url: https://www.monash.edu/engineering/lehaivu#research_5b551acdd61e1
-    group: monash
+    group: former
     tier: 3
     highlight: true
 
@@ -83,7 +80,7 @@ people:
     role: Innovation Manager, imec
     relation: Project collaborator
     url: https://www.linkedin.com/in/eric-van-der-hulst-5452b04/
-    group: uantwerp
+    group: current
     tier: 3
     highlight: true
 
@@ -92,15 +89,15 @@ people:
     role: IDLab, University of Antwerp – imec
     relation: Co-author and thesis co-supervisor
     url: https://www.uantwerpen.be/en/staff/jens-duym_22771/
-    group: uantwerp
-    tier: 4
+    group: current
+    tier: 2
 
   - id: sels
     name: Seppe Sels
     role: PhD, Senior Researcher, University of Antwerp
     relation: Co-author
     url: https://www.linkedin.com/in/seppe-sels-1990/
-    group: uantwerp
+    group: current
     tier: 4
 
   - id: willems
@@ -108,15 +105,15 @@ people:
     role: PhD, Project Leader, Arch&Teco
     relation: Co-author
     url: https://www.linkedin.com/in/alex-willems-2673a659/
-    group: industry
+    group: current
     tier: 4
 
   - id: vasseur
     name: Olivier Vasseur
-    role: ""
+    role: PhD
     relation: Collaborator
     url: https://www.linkedin.com/in/olivier-ao-vasseur/
-    group: other
+    group: current
     tier: 4
 
   - id: luu
@@ -124,7 +121,7 @@ people:
     role: PhD, Monash University
     relation: Co-author
     url: https://www.researchgate.net/profile/Luu_Quang_Hung
-    group: monash
+    group: former
     tier: 4
 
   - id: tnguyen
@@ -132,7 +129,7 @@ people:
     role: PhD, Monash University
     relation: Co-author
     url: https://www.linkedin.com/in/thai-nguyen-258968119/
-    group: monash
+    group: former
     tier: 4
 
   - id: anguyen
@@ -140,7 +137,29 @@ people:
     role: PhD, Dublin
     relation: Collaborator
     url: https://www.linkedin.com/in/nda97531/
-    group: academia
+    group: former
+    tier: 4
+
+  - id: anguyen2
+    name: Anh Nguyen
+    role: Cincinnati
+    relation: Former collaborator
+    url: https://sg.linkedin.com/in/anh-nguyen-1998x3
+    group: former
+    tier: 4
+
+  - id: lnguyen
+    name: Luc Nguyen
+    role: Viettel
+    relation: Former collaborator
+    group: former
+    tier: 4
+
+  - id: gnguyen
+    name: Giang Nguyen
+    role: Viettel
+    relation: Former colleague; co-author
+    group: former
     tier: 4
 
 # Connections between people (co-authorship / shared projects)
@@ -157,3 +176,5 @@ links:
   - [bach, dnguyen]
   - [dnguyen, hnguyen]
   - [htrinh, hnguyen]
+  - [gnguyen, dnguyen]
+  - [gnguyen, lnguyen]

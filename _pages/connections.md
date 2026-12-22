@@ -17,15 +17,17 @@ nav_order: 3
 <h2 class="mt-4">People</h2>
 
 <div class="connections-people">
-{% assign tier_names = "Closest collaborators,Close collaborators,Collaborators,Wider network" | split: "," %}
-{% for t in (1..4) %}
+{% assign tier_names = "Main supervisors,Close collaborators,Collaborators,Former collaborators" | split: "," %}
+{% comment %} Only tiers 1-3 are listed as text; tier 4 appears in the graph only. {% endcomment %}
+  {% for t in (1..3) %}
   {% assign tier_people = site.data.connections.people | where: "tier", t %}
   {% if tier_people.size > 0 %}
     <h3 class="connections-tier">{{ tier_names[forloop.index0] }}</h3>
     <ul class="connections-list">
       {% for p in tier_people %}
         <li>
-          <a href="{{ p.url }}" target="_blank" rel="noopener noreferrer">{% if p.highlight %}<strong>{{ p.name }}</strong>{% else %}{{ p.name }}{% endif %}</a>
+          {% capture person_name %}{% if p.highlight %}<strong>{{ p.name }}</strong>{% else %}{{ p.name }}{% endif %}{% endcapture %}
+          {% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener noreferrer">{{ person_name }}</a>{% else %}{{ person_name }}{% endif %}
           {%- if p.role != "" %}, {{ p.role }}{% endif %}
           {%- if p.relation %} <span class="connections-relation">({{ p.relation }})</span>{% endif %}
         </li>
@@ -122,11 +124,8 @@ nav_order: 3
     if (!container || typeof d3 === "undefined") return;
 
     const palette = {
-      uantwerp: "#d62728",
-      industry: "#1f77b4",
-      monash: "#2ca02c",
-      academia: "#9467bd",
-      other: "#7f7f7f",
+      current: "#1f77b4",
+      former: "#9aa5b1",
     };
     const color = (g) => palette[g] || "#7f7f7f";
 
@@ -205,7 +204,8 @@ nav_order: 3
       .selectAll("g")
       .data(nodes)
       .join("g")
-      .attr("class", "node");
+      .attr("class", "node")
+      .style("cursor", (d) => (d.url ? "pointer" : "default"));
 
     node
       .append("circle")

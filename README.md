@@ -13,6 +13,7 @@ Source of [khaclinh.github.io](https://khaclinh.github.io), built with Jekyll an
 | Connections graph (people, tiers, links)                                                                                    | `_data/connections.yml`                                            |
 | Social / contact links                                                                                                      | `_data/socials.yml`                                                |
 | Publications (BibTeX; `selected={true}` shows on home page, `status={submitted}` lists it under "Manuscripts under review") | `_bibliography/papers.bib`, venue badges in `_data/venues.yml`     |
+| Contact page                                                                                                                | `_pages/contact.md`                                                |
 | News / short updates                                                                                                        | `_news/YYYY-MM-DD-title.md`                                        |
 | Stories / blog posts                                                                                                        | `_posts/YYYY-MM-DD-title.md`                                       |
 | Images, videos, data, PDFs                                                                                                  | `assets/img/`, `assets/video/`, `assets/pdf/`                      |

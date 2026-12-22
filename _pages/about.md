@@ -12,16 +12,18 @@ profile:
     <p>IDLab, University of Antwerp – imec</p>
     <p>Antwerp, Belgium</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+# news, latest posts and selected papers are rendered in the page body below (to fit the reviewer/patent sections in between),
+# so the layout's own blocks are switched off; `limit` and `scrollable` are still used.
+selected_papers: false
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
@@ -47,3 +49,25 @@ and wearable-sensor activity recognition. I am motivated to turn emerging AI res
 [imec.ICON HAIROAD](https://www.imec-int.com/en/research-portfolio/hairoad) (hybrid AI for predictive road maintenance), and [imec.ICON ORCAS](https://www.bluecluster.eu/projects/orcas-0) (offshore resilient cable and asset shielding).
 
 See my [publications]({{ '/publications/' | relative_url }}) and [connections]({{ '/connections/' | relative_url }}) for more.
+
+<h2><a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a></h2>
+
+{% include news_list.liquid limit=page.announcements.limit scrollable=page.announcements.scrollable %}
+
+<h2><a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a></h2>
+
+{% include latest_posts.liquid %}
+
+## reviewer service
+
+- **Conferences:** WACV 2024, ICRA 2025, CVPR 2025, NeurIPS 2026
+- **Journals:** IEEE Transactions on Field Robotics (T-FR), IEEE Transactions on Image Processing (TIP)
+
+## patent
+
+- **US patent (co-author), 2022:** Manpower management system; deep learning for human activity recognition using wearable sensors.
+  [US20220067629A1](https://patents.google.com/patent/US20220067629A1/en)
+
+<h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a></h2>
+
+{% include selected_papers.liquid %}
