@@ -3,17 +3,17 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: Your
+first_name: Linh
 middle_name:
-last_name: Name
+last_name: Trinh
 contact_note: >
   Email is the best way to reach me. I am happy to discuss collaborations, reviews, and student projects.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal scientific homepage: research, publications, news, and stories.
+  Linh Trinh, AI researcher and PhD candidate at University of Antwerp - imec. Computer vision, domain generalization, multimodal perception for autonomous systems.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: computer vision, domain generalization, object detection, phd, research # add your own keywords or leave empty
+keywords: Linh Trinh, computer vision, domain generalization, object detection, autonomous systems, unmanned surface vehicles, sensor fusion, deep learning # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🔬 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -337,8 +337,8 @@ display_categories: ["stories"] # these categories will be displayed on the fron
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Name]
-  first_name: [Your, Y.]
+  last_name: [Trinh]
+  first_name: [Linh, L.]
 
   style: apa
   locale: en
@@ -395,13 +395,14 @@ filtered_bibtex_keywords:
     preview,
     selected,
     slides,
+    status,
     supp,
     video,
     website,
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3 # leave blank to always show all authors
+max_author_limit: 7 # leave blank to always show all authors
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.

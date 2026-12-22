@@ -1,10 +1,10 @@
 # this file contains the social media links and usernames of the author
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
-email: your.email@domain.com # your email address
-# scholar_userid: XXXXXXXXXXXX # your Google Scholar ID (the "user=" value in your Scholar profile URL)
-# orcid_id: 0000-0000-0000-0000 # your ORCID ID
+email: linhtk.dhbk@gmail.com # your email address
+scholar_userid: FtcBjx8AAAAJ # your Google Scholar ID
+orcid_id: 0000-0002-7679-5511 # your ORCID ID
 github_username: khaclinh # your GitHub user name
-# linkedin_username: your-linkedin # your LinkedIn user name
+linkedin_username: linh-trinh-5b2157261 # your LinkedIn user name
 # cv_pdf: /assets/pdf/cv.pdf # path to your CV PDF file (add the file under assets/pdf/)
 rss_icon: true # comment this line to hide the RSS icon

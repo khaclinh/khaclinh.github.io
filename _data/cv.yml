@@ -1,0 +1,202 @@
+# CV data rendered on /cv/ (RenderCV-style format, see _pages/cv.md).
+# Publications are not duplicated here: they live in _bibliography/papers.bib.
+# Entries marked [TODO] are placeholders to fill in later.
+cv:
+  name: Linh Trinh
+  label: AI Researcher & PhD Candidate in Computer Vision
+  email: linhtk.dhbk@gmail.com
+  website: https://khaclinh.github.io
+  address:
+    city: Antwerp
+    region: Belgium
+  summary: >-
+    AI researcher with nearly a decade of experience bridging scientific research and industrial product development.
+    Technical expertise spans computer vision, deep learning, multimodal sensor fusion, data science, time-series processing,
+    reinforcement learning, and robotics, extending to vision foundation and generative vision models. This work has been applied
+    across diverse domains, from perception for commercial electric vehicles to autonomous surface vessels, offshore robotics,
+    and wearable-sensor activity recognition.
+
+  sections:
+    Experience:
+      - company: University of Antwerp – imec (IDLab)
+        position: AI Researcher
+        location: Antwerp, Belgium
+        url: https://www.uantwerpen.be/en/research-groups/idlab/
+        start_date: 2023-10
+        end_date: present
+        highlights:
+          - Develop computer vision methods in the Horizon Europe INNO2MARE project, investigating object detection and generalization beyond training environments for autonomous shipping.
+          - Coordinate and contribute to multimodal sensor fusion research in the imec.ICON HAIROAD project (Hybrid AI for Predictive Road Maintenance).
+          - Develop digital twin and reinforcement learning algorithms in the imec.ICON ORCAS project (Offshore Resilient Cable and Asset Shielding) — currently active.
+          - Contribute to an imec.ICON research proposal on X-ray security screening and threat detection.
+          - "Tools: PyTorch, Python, ONNX, ROS."
+
+      - company: VinFast
+        position: ADAS Data Science Manager
+        start_date: 2020-10
+        end_date: 2023-09
+        highlights:
+          - Led a data science team developing computer vision and deep learning models for perception systems based on multimodal sensor fusion of camera, lidar, radar and ultrasonic sensors.
+          - Coordinated collection, preprocessing, and analysis of large-scale autonomous driving datasets to support model development and assessment.
+          - Managed budget planning, AI engineering recruitment, and team activities, bringing resource and delivery considerations into ADAS project planning.
+          - "Tools: PyTorch, C++, Python, RTMaps, AzureML, Databricks, Airflow, ROS2, TensorRT, ONNX."
+
+      - company: Vingroup Advanced Analytics
+        position: Data Science Leader
+        start_date: 2019-09
+        end_date: 2020-09
+        highlights:
+          - Led a team developing large-scale AI and data-driven solutions for electric-vehicle perception, including camera-lidar sensor fusion and deep learning-based object detection models; code quality assessment.
+          - "Tools: PyTorch, C++, Python, AzureML, Databricks, ROS2, ONNX, TensorRT."
+
+      - company: Plus-zero Inc.
+        position: AI Engineer
+        location: Japan
+        start_date: 2018-10
+        end_date: 2019-08
+        highlights:
+          - Developed camera-lidar sensor fusion based detection and segmentation models for autonomous driving and ADAS.
+          - "Tools: TensorFlow, C++, Python, Java, AWS ML, ONNX."
+
+      - company: Mitech Inc.
+        position: AI Engineer
+        location: Japan
+        start_date: 2017-02
+        end_date: 2018-07
+        highlights:
+          - Developed time-series algorithms for anomaly detection.
+          - "Tools: Python, TensorFlow, AWS Lambda."
+
+      - company: Vinayamato Inc.
+        position: Software Engineer
+        location: Tokyo, Japan
+        start_date: 2014-09
+        end_date: 2016-12
+        highlights:
+          - Developed and maintained educational software for clients.
+          - "Tools: PHP, C#, SQL, JavaScript."
+
+    Education:
+      - institution: University of Antwerp
+        location: Antwerp, Belgium
+        url: https://www.uantwerpen.be/
+        area: Applied Engineering
+        studyType: PhD candidate
+        start_date: 2023-10
+        end_date: present
+        highlights:
+          - "Research focus: domain generalization in visual perception for autonomous systems."
+          - "Supervisors: Dr. Ali Anwar and Prof. Siegfried Mercelis (IDLab)."
+          - PhD defense expected in February 2027.
+
+      - institution: Hanoi University of Science and Technology
+        location: Hanoi, Vietnam
+        url: https://hust.edu.vn/
+        area: Data Science
+        studyType: M.Sc.
+        start_date: 2017-04
+        end_date: 2018-10
+
+      - institution: Hanoi University of Science and Technology
+        location: Hanoi, Vietnam
+        url: https://hust.edu.vn/
+        area: Information Technology
+        studyType: Engineering degree
+        start_date: 2009-09
+        end_date: 2014-06
+
+    Student Supervision:
+      # [TODO] Replace the placeholders below with student names, thesis titles and years.
+      - bullet: "**Master's thesis, University of Antwerp (2025–2026):** [TODO: student name] — [TODO: thesis title] (vision foundation models)."
+      - bullet: "**Master's thesis, University of Antwerp (2025–2026):** [TODO: student name] — [TODO: thesis title] (generative vision models)."
+      - bullet: "**Master's thesis, University of Antwerp (2025–2026):** [TODO: student name] — [TODO: thesis title] (world foundation models)."
+      - bullet: "**Master's thesis, University of Antwerp (2025–2026):** [TODO: student name] — [TODO: thesis title] ([TODO: topic])."
+      - bullet: "**Vingroup Applied AI Talent Program (2020–2023):** supervised more than 100 AI engineers, complementing industrial team management with broader talent development."
+
+    Teaching:
+      # [TODO] Add courses / teaching assistance, or delete this section.
+      - bullet: "[TODO: course name], [TODO: institution] ([TODO: year]) — [TODO: role, e.g. teaching assistant]."
+
+    Projects:
+      - name: INNO2MARE (Horizon Europe)
+        url: https://www.inno2mare.eu/
+        summary: Object detection and domain generalization beyond training environments for autonomous shipping.
+      - name: imec.ICON HAIROAD
+        summary: Hybrid AI for predictive road maintenance; multimodal sensor fusion research.
+      - name: imec.ICON ORCAS
+        summary: Offshore resilient cable and asset shielding; digital twin and reinforcement learning development.
+
+    Publications:
+      - bullet: "Journal and conference papers in computer vision, domain generalization, autonomous vehicles and unmanned surface vehicles (AAAI, WACV, ITSC, IECON, Ocean Engineering, IEEE Transactions on Reliability, ...). See the full list on the [publications page](/publications/) and [Google Scholar](https://scholar.google.com/citations?user=FtcBjx8AAAAJ)."
+
+    Awards:
+      - title: First Prize, 2nd Monocular Depth Estimation Challenge (MDEC)
+        awarder: CVPR 2023 Workshops
+        date: 2023
+      - title: Best Team Leader
+        awarder: VinFast
+        date: 2022
+      - title: Best Paper Award
+        awarder: Conference on Fundamental and Applied IT Research (FAIR)
+        date: 2018
+      - title: Silver Medal, Vietnamese National Chemistry Olympiad
+        date: 2009
+
+    Patents:
+      - bullet: "**US patent (co-author), 2022:** Manpower management system — deep learning for human activity recognition using wearable sensors. [TODO: patent number / link]"
+
+    Academic Service:
+      - bullet: "**Reviewer:** WACV 2024, ICRA 2025, CVPR 2025, NeurIPS 2026, among others."
+
+    Skills:
+      - name: Visual AI
+        icon: fa-solid fa-eye
+        keywords: "Visual data processing, domain generalization, contrastive and representation learning, vision foundation models, visual imaging sensors"
+      - name: Multimodal and temporal learning
+        icon: fa-solid fa-layer-group
+        keywords: "Sensor fusion, time-series analysis, anomaly detection"
+      - name: Programming and frameworks
+        icon: fa-solid fa-code
+        keywords: "Python, PyTorch, C/C++, ROS2, TensorRT, MATLAB, SQL"
+      - name: Engineering tools
+        icon: fa-solid fa-gears
+        keywords: "Docker, Airflow, Azure, Databricks, Kubernetes, Spark"
+      - name: Leadership
+        icon: fa-solid fa-users
+        keywords: "AI team management, mentoring, collaborative R&D coordination, proposal contributions, recruitment, budget planning"
+
+    Languages:
+      - name: Vietnamese
+        summary: Native
+      - name: English
+        summary: Fluent
+      - name: Japanese
+        summary: Fluent
+      - name: French
+        summary: Beginner
+
+    References:
+      - name: Dr. Ali Anwar
+        icon: fa-solid fa-user
+        reference: Main PhD supervisor; Senior Researcher, IDLab, University of Antwerp – imec, Belgium.
+      - name: Prof. Siegfried Mercelis
+        icon: fa-solid fa-user
+        reference: PhD co-supervisor; IDLab, University of Antwerp – imec, Belgium.
+      - name: Dr. Eric Van der Hulst
+        icon: fa-solid fa-user
+        reference: Project co-worker; Innovation Manager, imec, Belgium.
+      - name: Dr. Nguyen Bach
+        icon: fa-solid fa-user
+        reference: Former co-worker; Principal Engineer, Microsoft GenAI, USA.
+      - name: Dr. Hoang Trinh
+        icon: fa-solid fa-user
+        reference: Former co-worker; Engineering Manager, Meta, USA.
+      - name: Dr. Dung Nguyen
+        icon: fa-solid fa-user
+        reference: Former co-worker; Director of AI Research, FPT, Vietnam.
+      - name: Prof. Le Hai Vu
+        icon: fa-solid fa-user
+        reference: Former supervisor; Faculty of Engineering, Monash University, Australia.
+      - name: Dr. Nguyen Quang Huy
+        icon: fa-solid fa-user
+        reference: Former co-worker; Senior Engineering Director, NVIDIA, USA.

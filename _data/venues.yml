@@ -1,8 +1,62 @@
-# Badge colors / links for the `abbr` field of entries in _bibliography/papers.bib
-"CVPR":
-  url: https://cvpr.thecvf.com/
-  color: "#00369f"
+# Badge links / colors for the `abbr` field of entries in _bibliography/papers.bib
+"AAAI":
+  url: https://aaai.org/conference/aaai/
+  color: "#1f4e79"
+
+"OE":
+  url: https://www.sciencedirect.com/journal/ocean-engineering
+  color: "#00627a"
+
+"T-REL":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=24
+  color: "#00629b"
+
+"OJ-ITS":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8784355
+  color: "#00629b"
+
+"ITSC":
+  url: https://ieee-itss.org/
+  color: "#00629b"
+
+"IECON":
+  url: https://www.ieee-ies.org/
+  color: "#00629b"
+
+"ICRA":
+  url: https://www.ieee-ras.org/conferences-workshops/flagship/icra
+  color: "#00629b"
 
 "WACV":
   url: https://wacv.thecvf.com/
   color: "#009f36"
+
+"WACVW":
+  url: https://wacv.thecvf.com/
+  color: "#009f36"
+
+"CVPRW":
+  url: https://cvpr.thecvf.com/
+  color: "#00369f"
+
+"TMLR":
+  url: https://jmlr.org/tmlr/
+  color: "#8b1a1a"
+
+"NCAA":
+  url: https://link.springer.com/journal/521
+  color: "#5b5b5b"
+
+"NICS":
+  color: "#6c757d"
+
+"SoICT":
+  url: https://dl.acm.org/conference/soict
+  color: "#6c757d"
+
+"CISIS":
+  url: https://link.springer.com/book/10.1007/978-3-030-20005-3
+  color: "#6c757d"
+
+"FAIR":
+  color: "#6c757d"
