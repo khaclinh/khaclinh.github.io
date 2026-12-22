@@ -1,5 +1,31 @@
-# Map co-author last names (lowercase) to their homepages so they are linked on the publications page, e.g.:
-# "coauthor":
-#   - firstname: ["A.", "Alice"]
-#     url: https://example.com
-{}
+# Links co-author names on the publications page.
+# Keys are lowercase last names; `firstname` lists every spelling used in _bibliography/papers.bib.
+"anwar":
+  - firstname: ["Ali", "A."]
+    url: https://aanwark.github.io/
+
+"mercelis":
+  - firstname: ["Siegfried", "S."]
+    url: https://www.uantwerpen.be/nl/personeel/siegfried-mercelis/
+
+"duym":
+  - firstname: ["Jens", "J."]
+    url: https://www.uantwerpen.be/en/staff/jens-duym_22771/
+
+"vu":
+  - firstname: ["Hai", "H.", "Le Hai"]
+    url: https://www.monash.edu/engineering/lehaivu#research_5b551acdd61e1
+
+"bach":
+  - firstname: ["Nguyen", "N."]
+    url: https://nguyenbh.github.io/
+
+"trinh":
+  - firstname: ["Hoang", "H."]
+    url: https://www.linkedin.com/in/hoangnguyen79/
+
+"nguyen":
+  - firstname: ["Dung", "D."]
+    url: https://www.linkedin.com/in/dung-nguyen-69b44430/
+  - firstname: ["Huy", "H."]
+    url: https://www.linkedin.com/in/huy-q-nguyen-5a21a27/

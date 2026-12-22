@@ -28,7 +28,7 @@ latest_posts:
 
 I am an **AI researcher** with nearly a decade of experience bridging scientific research and industrial product development.
 I am currently a **PhD candidate in Applied Engineering at the [University of Antwerp – imec](https://www.uantwerpen.be/en/research-groups/idlab/)**,
-supervised by Dr. Ali Anwar and Prof. Siegfried Mercelis, working on **domain generalization in visual perception for autonomous systems**
+supervised by [Dr. Ali Anwar](https://aanwark.github.io/) and [Prof. Siegfried Mercelis](https://www.uantwerpen.be/nl/personeel/siegfried-mercelis/), working on **domain generalization in visual perception for autonomous systems**
 (PhD defense expected in February 2027).
 
 Before my PhD, I led data science and ADAS perception teams at **VinFast** and **Vingroup**, building camera, lidar, radar and ultrasonic
@@ -45,6 +45,6 @@ and wearable-sensor activity recognition. I am motivated to turn emerging AI res
 - Reinforcement learning and digital twins for robotics
 
 **Current projects:** Horizon Europe [Inno2Mare](https://www.inno2mare.eu/) (autonomous shipping),
-imec.ICON HAIROAD (hybrid AI for predictive road maintenance), and imec.ICON ORCAS (offshore resilient cable and asset shielding).
+[imec.ICON HAIROAD](https://www.imec-int.com/en/research-portfolio/hairoad) (hybrid AI for predictive road maintenance), and [imec.ICON ORCAS](https://www.bluecluster.eu/projects/orcas-0) (offshore resilient cable and asset shielding).
 
 See my [CV]({{ '/cv/' | relative_url }}) and [publications]({{ '/publications/' | relative_url }}) for more.
