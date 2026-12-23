@@ -12,7 +12,7 @@ nav_order: 5
 **Affiliation**
 
 IDLab, University of Antwerp – imec<br>
-Antwerp, Belgium
+Sint-Pietersvliet 7, 2000 Antwerpen, Belgium
 
 **Profiles**
 
