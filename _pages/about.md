@@ -48,7 +48,7 @@ and wearable-sensor activity recognition. I am motivated to turn emerging AI res
 **Current projects:** Horizon Europe [Inno2Mare](https://www.inno2mare.eu/) (autonomous shipping),
 [imec.ICON HAIROAD](https://www.imec-int.com/en/research-portfolio/hairoad) (hybrid AI for predictive road maintenance), and [imec.ICON ORCAS](https://www.bluecluster.eu/projects/orcas-0) (offshore resilient cable and asset shielding).
 
-See my [publications]({{ '/publications/' | relative_url }}) and [connections]({{ '/connections/' | relative_url }}) for more.
+See my [publications]({{ '/publications/' | relative_url }}) and [projects]({{ '/projects/' | relative_url }}) for more.
 
 <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a></h2>
 

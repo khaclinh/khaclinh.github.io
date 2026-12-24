@@ -1,5 +1,6 @@
 ---
 layout: page
+published: false # connections page hidden for now; delete this line to show it again
 permalink: /connections/
 title: connections
 description: People I work with and have worked with. Closer and larger nodes mean closer collaboration.

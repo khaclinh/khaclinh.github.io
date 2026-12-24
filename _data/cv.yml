@@ -105,13 +105,24 @@ cv:
     Projects:
       - name: INNO2MARE (Horizon Europe)
         url: https://www.inno2mare.eu/
-        summary: Object detection and domain generalization beyond training environments for autonomous shipping.
-      - name: imec.ICON HAIROAD
+        start_date: 2021
+        end_date: 2026
+        summary: Strengthening the capacity for excellence of Slovenian and Croatian innovation ecosystems to support the digital and green transitions of maritime regions. Role — computer vision researcher.
+      - name: HAIROAD (imec.ICON)
         url: https://www.imec-int.com/en/research-portfolio/hairoad
-        summary: Hybrid AI for predictive road maintenance; multimodal sensor fusion research.
-      - name: imec.ICON ORCAS
+        start_date: 2023
+        end_date: 2025
+        summary: Hybrid AI for Predictive Road Maintenance. Role — key computer vision and sensor fusion researcher.
+      - name: ORCAS (imec.ICON)
         url: https://www.bluecluster.eu/projects/orcas-0
-        summary: Offshore resilient cable and asset shielding; digital twin and reinforcement learning development.
+        start_date: 2026
+        end_date: 2029
+        summary: Offshore Resilient Cable and Asset Shielding. Role — simulation (digital twin) and reinforcement learning algorithm researcher.
+      - name: Citizen Science — Litter Detection (University project)
+        url: https://magazine.uantwerpen.be/en/sustainability-climate-environment/what-litter-really-does-to-our-neighbourhoods
+        start_date: 2025
+        end_date: present
+        summary: Litter detection with the University of Antwerp and De Morgen. Role — computer vision model developer.
 
     Publications:
       - bullet: "Journal and conference papers in computer vision, domain generalization, autonomous vehicles and unmanned surface vehicles (AAAI, WACV, ITSC, IECON, Ocean Engineering, IEEE Transactions on Reliability, ...). See the full list on the [publications page](/publications/) and [Google Scholar](https://scholar.google.com/citations?user=FtcBjx8AAAAJ)."
